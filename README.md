@@ -64,4 +64,4 @@ This repository includes an automated GitHub Actions workflow at `.github/workfl
 
 ## License
 
-GNU GENERAL PUBLIC LICENSE Copyright &copy; 2026 BPMN Architect / Unfoundry.
+GNU General Public License Copyright &copy; 2026 BPMN Architect / Unfoundry.
