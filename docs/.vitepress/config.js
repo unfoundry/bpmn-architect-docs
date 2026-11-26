@@ -1,9 +1,10 @@
 import { defineConfig } from 'vitepress';
+import { withMermaid } from 'vitepress-plugin-mermaid';
 
 const base = process.env.BASE_PATH || '/bpmn-architect-docs/';
 
 // https://vitepress.dev/reference/site-config
-export default defineConfig({
+export default withMermaid(defineConfig({
   title: 'BPMN Architect',
   description: 'Collaborative enterprise BPMN 2.0 process modeling platform with headless microservice persistence & high-availability static rendering',
   base,
@@ -118,5 +119,5 @@ export default defineConfig({
       copyright: 'Copyright © 2026 BPMN Architect / Unfoundry'
     }
   }
-});
+}));
 
