@@ -31,7 +31,7 @@ flowchart TD
     end
 
     Browser -->|Static HTML/JS/CSS Assets| Proxy
-    Browser -->|API Requests (/api/*)| Proxy
+    Browser -->|"API Requests (/api/*)"| Proxy
     Proxy -->|Static Diagram Fallback| DiskStore
     Proxy -->|REST API Proxy| FastAPI
     SecPipeline -->|Atomic File Replace| DiskStore

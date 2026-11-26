@@ -43,7 +43,7 @@ flowchart TD
     Client["bpmn-architect-ui<br/>(Client Static Modeler)"] -->|Dual-Save & Lock APIs| Service["bpmn-architect-service<br/>(Headless Python Microservice)"]
     Client -.->|Static Fallback Read| Storage[("Diagram Filestore<br/>({id}.bpmn & {id}.svg)")]
     Service -->|Atomic Disk Writes| Storage
-    ThirdParty["External Systems<br/>(Wikis, Jira, Markdown)"] -->|GET /api/diagram/{id}/svg| Service
+    ThirdParty["External Systems<br/>(Wikis, Jira, Markdown)"] -->|"GET /api/diagram/{id}/svg"| Service
     Docs["bpmn-architect-docs<br/>(VitePress Portal)"] -.->|Documentation| Client
     Docs -.->|Documentation| Service
 ```
