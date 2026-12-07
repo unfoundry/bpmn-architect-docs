@@ -20,6 +20,9 @@ The Process Library serves as the home dashboard:
 - **Searchable Create Process Modal**:
   - Filterable template gallery (`Search templates...` + category dropdown) backed by `templates/templates.json`.
   - Set **Visibility** (`Public` or `Private`), **Folder Path** (with autocomplete), or upload an existing `.bpmn` XML file.
+- **Offline Local Draft (No API Required)**:
+  - If the API service is unavailable, users can still create and edit **1 Local Browser Draft** (`New Local Draft` in the offline banner or via `+ New Process`), cached in browser `localStorage`.
+  - Once the API service is reachable again, a **Publish** button appears on the Local Draft card so the user can choose a **Folder Path** and **Visibility** (`Public`/`Private`) and save it to the server.
 
 ---
 

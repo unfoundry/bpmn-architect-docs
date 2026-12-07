@@ -95,3 +95,12 @@ When a diagram is loaded via static storage while the microservice is offline:
 - **Status Footer**: Notes `• Static storage mode (API service offline)`.
 - **Edit Button**: Softens to an outline button with a tooltip explaining that editing requires the API microservice.
 
+---
+
+## 5. Offline Local Draft (Single Browser-Cached Diagram)
+
+When the API microservice is completely unreachable, users can still create and edit **1 Local Draft** stored directly in browser `localStorage` (`bpmn_local_draft_meta` and `bpmn_draft_local_draft`):
+- **Creating Offline**: Click **New Local Draft** in the offline banner (or `+ New Process`) to start from a template or upload a `.bpmn` file. If a Local Draft already exists, the UI prompts before replacing it.
+- **Editing Offline**: Opens at `/edit/?id=local_draft` without requiring a server lock token, saving both BPMN XML and metadata locally.
+- **Publishing When Online**: Once the API service is reachable again, the Local Draft card displays a **Publish** button so the user can choose a **Folder Path** and **Visibility** (`Public`/`Private`), upload it to the server, and clear the local draft.
+
