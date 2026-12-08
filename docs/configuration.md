@@ -143,6 +143,7 @@ IDLE_TIMEOUT_MIN=15
 | `AUTH_METHOD` | `master-key` | `none`, `master-key`, `iis-header`, `ldap`, or `iis-ldap` |
 | `MASTER_KEY` | `dev-master-key-12345` | Shared secret when `AUTH_METHOD=master-key` |
 | `IIS_HEADER_NAME` | `X-Forwarded-User` | Reverse-proxy Windows Auth header |
+| `STRIP_USERNAME_DOMAIN` | `true` | Strip `ORG\` or `@domain` globally (e.g. `CHRISTIE\elvis.tony` &rarr; `elvis.tony`) |
 | `IIS_ADMIN_USERS` | `admin,CORP\admin` | Comma-separated admin accounts for `iis-header` / fallback |
 | `LDAP_SERVER_URL` | `ldap://127.0.0.1:389` | Directory URL (`ldaps://...:636` for SSL) |
 | `LDAP_BIND_DN` | `""` | Service account DN for directory queries |
